@@ -11,4 +11,5 @@ export default defineConfig({
     react(),       // enables React fast refresh, JSX support
     tailwindcss(), // enables Tailwind processing
   ],
+  base: "/Weather-App/", // ensures assets are loaded correctly in production
 });
